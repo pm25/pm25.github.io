@@ -1,0 +1,1 @@
+import{i as e,r as t,s as n}from"./site-DL5z0GFe.js";function r(e,[t,n]){return Math.min(n,Math.max(t,e))}var i=n(e(),1);t();var a=i.createContext(void 0);function o(e){let t=i.useContext(a);return e||t||`ltr`}export{r as n,o as t};
