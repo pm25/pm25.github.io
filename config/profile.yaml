@@ -32,7 +32,7 @@ profile:
         package: "react-icons/fa6"
 
     - name: "Résumé"
-      url: "/pdf/sample-resume.pdf"
+      url: "/pdf/pin-yen-cv-public.pdf"
       icon:
         name: "FaRegIdBadge"
         package: "react-icons/fa6"
